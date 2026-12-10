@@ -1,0 +1,4 @@
+analysis,trait,cs,size,lead,lead_rsid,lead_pip,contains_rs1800437,purity
+all variants,BMI,L2,1,19:45800774:A:T,rs34759281,0.962,FALSE,1
+all variants,BMI,L1,5,19:45678134:G:C,rs1800437,0.221,TRUE,0.997
+all variants,Cholelithiasis,L2,18,19:45893249:T:A,rs12976390,0.21,FALSE,0.567

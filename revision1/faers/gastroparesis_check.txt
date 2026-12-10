@@ -1,0 +1,4 @@
+openFDA drug/event, queried 11 Dec 2026, receivedate <= 20261108:
+patient.reaction.reactionmeddrapt.exact:"GASTROPARESIS" -> 0 reports ("No matches found").
+Free-text search reactionmeddrapt:gastroparesis -> the only gastroparesis PT present is "DIABETIC GASTROPARESIS" (366 reports), which was not in the query.
+Hence the published paralytic ileus FAERS estimate used ILEUS PARALYTIC reports only; K11_PARALIL and K11_PARALIL_ONLY counts are identical in every comparison.

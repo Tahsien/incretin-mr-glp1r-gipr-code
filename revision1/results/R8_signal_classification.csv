@@ -1,0 +1,7 @@
+stratum,comparator,n_outcomes,n_signals,R,R_uncertain,W,A,signals,supported_by_genetics
+all,all,20,12,3,1,3,5,NAION proxy; Diabetic retinopathy; Acute pancreatitis; Cholelithiasis; Cholecystitis; Ileus or obstruction; Paralytic ileus; Functional dyspepsia; Alopecia; Acute kidney injury; Thyroid cancer; Medullary thyroid cancer,0
+all,dpp4,20,10,4,1,3,2,NAION proxy; Optic nerve disorders; Cholelithiasis; Cholecystitis; Ileus or obstruction; Functional dyspepsia; Panic disorder; Alopecia; Thyroid cancer; Medullary thyroid cancer,0
+all,sglt2,20,16,8,1,3,4,NAION proxy; Optic nerve disorders; Diabetic retinopathy; Acute pancreatitis; Cholelithiasis; Cholecystitis; Ileus or obstruction; Paralytic ileus; Functional dyspepsia; Panic disorder; Anxiety disorders; Depression; Suicide or self-harm; Alopecia; Thyroid cancer; Medullary thyroid cancer,0
+t2d,all,20,8,3,0,3,2,Acute pancreatitis; Cholelithiasis; Cholecystitis; Paralytic ileus; Functional dyspepsia; Alopecia; Thyroid cancer; Medullary thyroid cancer,0
+t2d,dpp4,20,2,1,0,0,1,Functional dyspepsia; Thyroid cancer,0
+t2d,sglt2,20,7,4,0,1,2,Diabetic retinopathy; Acute pancreatitis; Cholelithiasis; Functional dyspepsia; Anxiety disorders; Thyroid cancer; Medullary thyroid cancer,0

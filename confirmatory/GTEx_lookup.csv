@@ -1,0 +1,3 @@
+tissue,eqtl_lead,eqtl_lead_p,eqtl_lead_slope,n_signif,n_matched_T2D,n_T2D_p_lt_1e5,pct_higher_expr_with_T2D_lowering,pct_among_T2D_p_lt_1e5,r_eqtl_lead_vs_T2D_lead,r_eqtl_lead_vs_rs10305492,T2D_p_at_eqtl_lead
+Pancreas,chr6_39064045_A_G_b38,1.38336e-12,-0.433333,102,101,69,93.1,100.0,0.0,0.0,0.00248
+Stomach,chr6_39071682_G_C_b38,1.41069e-07,-0.335228,60,59,51,94.9,100.0,0.0,-0.1128,8.04e-09

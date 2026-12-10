@@ -1,0 +1,6 @@
+# Python 3.13 (versions used 8 Nov 2026)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+pysam==0.24.1
+matplotlib==3.11.2

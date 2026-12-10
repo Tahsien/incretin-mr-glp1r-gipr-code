@@ -1,0 +1,85 @@
+{
+ "E": {
+  "H7_OPTNERVNAS": [
+   "OPTIC ISCHAEMIC NEUROPATHY",
+   "NON-ARTERITIC ANTERIOR ISCHAEMIC OPTIC NEUROPATHY"
+  ],
+  "H7_OPTNERVE": [
+   "OPTIC NEUROPATHY",
+   "OPTIC NERVE DISORDER",
+   "OPTIC NEURITIS"
+  ],
+  "DM_RETINOPATHY": [
+   "DIABETIC RETINOPATHY"
+  ],
+  "K11_ACUTPANC": [
+   "PANCREATITIS ACUTE",
+   "PANCREATITIS"
+  ],
+  "K11_CHOLELITH": [
+   "CHOLELITHIASIS"
+  ],
+  "K11_CHOLECYST": [
+   "CHOLECYSTITIS",
+   "CHOLECYSTITIS ACUTE"
+  ],
+  "K11_ILEUS": [
+   "ILEUS",
+   "INTESTINAL OBSTRUCTION"
+  ],
+  "K11_PARALIL": [
+   "ILEUS PARALYTIC",
+   "GASTROPARESIS"
+  ],
+  "K11_FUNCDYSP": [
+   "DYSPEPSIA"
+  ],
+  "J10_PNEUMONISOLLIQ": [
+   "PNEUMONIA ASPIRATION",
+   "ASPIRATION"
+  ],
+  "F5_PANIC": [
+   "PANIC ATTACK",
+   "PANIC DISORDER"
+  ],
+  "F5_ALLANXIOUS": [
+   "ANXIETY"
+  ],
+  "F5_DEPRESSIO": [
+   "DEPRESSION"
+  ],
+  "VWXY20_SUICI_OTHER_INTENTI_SELF_H": [
+   "SUICIDAL IDEATION",
+   "SUICIDE ATTEMPT",
+   "COMPLETED SUICIDE",
+   "INTENTIONAL SELF-INJURY"
+  ],
+  "ST19_FRACT_FEMUR": [
+   "FEMUR FRACTURE",
+   "HIP FRACTURE"
+  ],
+  "OSTEOPOROSIS_FRACTURE_FG": [
+   "OSTEOPOROTIC FRACTURE"
+  ],
+  "L12_ALOPECAREATA": [
+   "ALOPECIA",
+   "ALOPECIA AREATA"
+  ],
+  "N14_ACUTERENFAIL": [
+   "ACUTE KIDNEY INJURY"
+  ],
+  "C3_THYROID_GLAND_WIDE": [
+   "THYROID CANCER",
+   "PAPILLARY THYROID CANCER",
+   "THYROID NEOPLASM"
+  ],
+  "C3_THYROID_MEDULLARY_WIDE": [
+   "MEDULLARY THYROID CANCER"
+  ]
+ },
+ "D": {
+  "class": "patient.drug.openfda.generic_name.exact:(\"SEMAGLUTIDE\" \"LIRAGLUTIDE\" \"DULAGLUTIDE\" \"EXENATIDE\" \"LIXISENATIDE\" \"TIRZEPATIDE\" \"ALBIGLUTIDE\")",
+  "tirzepatide": "patient.drug.openfda.generic_name.exact:\"TIRZEPATIDE\""
+ },
+ "D_superseded_note": "The 'D' generic_name queries were superseded: semaglutide is not harmonised in openfda.generic_name. Final counts (keys Ac_/At_/N_class_v2/N_tirz_v2 in faers_counts_raw.json) used patient.drug.medicinalproduct with brand and generic names of semaglutide, liraglutide, dulaglutide, exenatide, lixisenatide, albiglutide and tirzepatide (class) or tirzepatide alone, any drug role."
+}
