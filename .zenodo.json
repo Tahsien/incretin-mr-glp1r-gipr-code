@@ -1,0 +1,11 @@
+{
+  "title": "Code and summary results for: Incretin receptor genetics and pharmacovigilance signals for GLP-1 receptor agonists: an exploratory Mendelian randomisation study",
+  "upload_type": "software",
+  "description": "Analysis code (Python and R) and summary results for an exploratory drug-target Mendelian randomisation study comparing GLP1R and GIPR coding-variant genetics with openFDA (FAERS) disproportionality signals for GLP-1 receptor agonists. Data sources: FinnGen R13, FinnGen R12 cross-biobank meta-analysis (UK Biobank, Million Veteran Program), gnomAD v3.1.2, GTEx v8 and openFDA.",
+  "creators": [
+    {"name": "Al-Quraishi, Tahsien", "affiliation": "School of Business, Melbourne Institute of Technology, Melbourne, Australia; College of Science, Al-Ayen Iraqi University, Nasiriyah, Iraq", "orcid": "0000-0003-3814-0431"}
+  ],
+  "license": "MIT",
+  "keywords": ["Mendelian randomisation", "GLP-1 receptor agonists", "GIPR", "pharmacovigilance", "FAERS", "colocalisation", "drug safety"],
+  "related_identifiers": [{"identifier": "https://osf.io/dh2mk", "relation": "isSupplementTo", "scheme": "url"}]
+}

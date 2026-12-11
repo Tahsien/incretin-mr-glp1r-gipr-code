@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code and summary results for: Incretin receptor genetics and pharmacovigilance signals for GLP-1 receptor agonists: an exploratory Mendelian randomisation study"
+authors:
+  - family-names: Al-Quraishi
+    given-names: Tahsien
+    orcid: "https://orcid.org/0000-0003-3814-0431"
+license: MIT
+repository-code: "https://github.com/Tahsien/incretin-mr-glp1r-gipr-code"
+version: 1.0.0
+date-released: 2026-12-11
